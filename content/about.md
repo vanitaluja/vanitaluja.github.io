@@ -3,6 +3,11 @@ title: "About Me"
 description: "Details about me."
 ---
 
+
+<img src="/images/matete.png" style="width: 90%; border-radius: 0px;">
+
+*Structural MRI I took of my own brain!*
+
 My interdisciplinary training to date has established a strong foundation in neurodevelopmental disorders, human brain imaging, and bioinformatics. Through clinical and research experiences, I have developed a nuanced understanding of the phenotypic heterogeneity in autism spectrum disorder and its potential neurobiological underpinnings. Concurrently, I pursued teaching and outreach activities that have enhanced my leadership, communication and mentoring skills, all of which are key competencies for a successful scientific career. Collectively, these experiences have prepared me to undertake the proposed research training plan and to further develop the expertise necessary for a career at the interface of basic and translational neuroscience.
 
 ### Clinical Autism Research & Bioinformatics. 
