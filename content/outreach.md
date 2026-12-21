@@ -7,7 +7,7 @@ In my opinion, science without effective communication is pointless. Even in jar
 
 ## taste of science San Diego
 
-<img src="/images/tos.jpeg" style="width: 70%; border-radius: 0px;">
+<img src="/images/tos.jpeg" style="width: 55ch; border-radius: 0px;">
 
 Taste of Science is a national nonprofit with chapters across the country. Each year, we host events that bring local scientists into the community to share their research in an accessible, jargon-free way. Our spring festival takes place at breweries and restaurants around San Diego, and the events are casual and fun. As a San Diego chapter lead, I delegate tasks to each member of the team, oversee event planning, and introduce our organization and speakers at the events.
 
@@ -23,7 +23,7 @@ Check out upcoming events on the [taste of science SD website](https://tasteofsc
 
 ## NeuWrite SD
 
-<img src="/images/neuwrite.png" style="width: 80%; border-radius: 0px;">
+<img src="/images/neuwrite.png" style="width: 65ch; border-radius: 0px;">
 
 NeuWrite is an organization devoted to bringing exciting science to a general audience in the form of short articles and podcasts. My role in the group involves writing, reviewing, and editing articles. Additionally, I am the group’s lead social media manager, where I work to spread awareness about our group as well as other resources for people who are interested in science but feel excluded by, for instance, scientists’ heavy use of jargon.
 
