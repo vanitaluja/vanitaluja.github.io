@@ -3,7 +3,7 @@ title: "Publications & Presentations"
 description: "List of published research."
 ---
 
-**Taluja V**, Nazari S, Zahiri J, Garmire L, Arias SJ, Barnes CC, Xiao Y, Pierce K, Courchesne E. Neurobiological Detection of Profound Autism Risk in Young Children. JAMA Network Open (in press). 2026 Dec 21;e2650073. doi: 10.1001/jamanetworkopen.2026.50073
+**Taluja V**, Nazari S, Zahiri J, Garmire L, Arias SJ, Barnes CC, Xiao Y, Pierce K, Courchesne E. Neurobiological Detection of Profound Autism Risk in Young Children. JAMA Netw Open. 2026;9(12):e2650073. doi:10.1001/jamanetworkopen.2026.50073 [link](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858306)
 
 Courchesne E, **Taluja V**, Pierce K. The Biology of Profound Autism: From Embryogenesis to Social Neural and Clinical Outcomes Through the Pre-School Years. submitted (2026).
 
