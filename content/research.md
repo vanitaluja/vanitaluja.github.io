@@ -11,7 +11,7 @@ The broad goal of my research is to connect the molecular biology of early brain
 
 ### Neurodevelopment in Autism - Human Cortical Organoids
 
-<img src="/images/organoids.jpg" style="width: 90%; border-radius: 0px;">
+<img src="/images/organoids.jpg" style="width: 55ch; border-radius: 0px;">
 
 *not yet published*
 
@@ -20,7 +20,7 @@ My current project is targeting this translational goal by culturing cortical or
 
 ### Profiles of Profound Autism at Early Ages
 
-<img src="/images/jama.png" style="width: 90%; border-radius: 0px;">
+<img src="/images/jama.png" style="width: 55ch; border-radius: 0px;">
 
 *published in [JAMA Network Open, 2026](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858306)*
 
