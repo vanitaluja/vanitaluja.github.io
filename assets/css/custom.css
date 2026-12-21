@@ -6,5 +6,5 @@
 
 /* Widens the main text/article column (default is 65ch) */
 .max-w-prose {
-  max-width: 100%; /* Or use 100% to fill the container */
+  max-width: 100%;
 }
