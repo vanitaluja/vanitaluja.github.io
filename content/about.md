@@ -4,7 +4,7 @@ description: "Details about me."
 ---
 
 
-<img src="/images/matete.png" style="width: 30%; border-radius: 0px;">
+<img src="/images/matete.png" style="width: 20ch; border-radius: 0px;">
 
 *Structural MRI I took of my own brain!*
 
