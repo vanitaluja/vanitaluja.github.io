@@ -1,0 +1,10 @@
+
+/* Widens the overall site container (default is 80rem) */
+.max-w-7xl {
+  max-width: 100rem;
+}
+
+/* Widens the main text/article column (default is 65ch) */
+.max-w-prose {
+  max-width: 100%; /* Or use 100% to fill the container */
+}
