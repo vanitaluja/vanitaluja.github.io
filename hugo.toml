@@ -15,6 +15,12 @@ summaryLength = 0
 [outputs]
   home = ["HTML", "RSS", "JSON"]
 
+[article]
+  width = "full"
+
+[list]
+  width = "full"
+
 [privacy]
   [privacy.vimeo]
     enableDNT = true
