@@ -13,7 +13,7 @@ My teaching philosophy is based on the belief that students can do amazing thing
 | --- | --- | --- |
 |**PSYC 168**<br>Psychological Disorders of Childhood<br>*Prof. E. Nathaniel Chapman* |	Teaching Assistant<br>Winter 2027 *in progress*	| UC San Diego Department of Psychology |
 |**BIPN 140**<br>Cellular Neurobiology<br>*Prof. Matthew Lovett-Barron* |	Teaching Assistant<br>Winter 2026	| UC San Diego School of Biological Sciences |
-|**NGP Bootcamp**<br>Introduction to Python & Linear Algebra<br>*Prof. Matthew Lovett-Barron & Prof. Mikio Aoi*	| Teaching Assistant<br>Summer 2025 & 2026	| UC San Diego Neurosciences Graduate Program |
+|**NGP Bootcamp**<br>Introduction to Python & Linear Algebra<br>*Prof. Matthew Lovett-Barron & Prof. Mikio Aoi*	| Teaching Assistant<br>Summer 2024 & 2025	| UC San Diego Neurosciences Graduate Program |
 |**MATH 109**<br>Mathematical Reasoning<br>*Prof. Bennett Chow* |	Supplemental Instruction Leader<br>Fall 2020 |	UC San Diego Teaching & Learning Commons |
 |**MATH 109**<br>Mathematical Reasoning<br>*Prof. Daniel Copeland* |	Supplemental Instruction Leader<br>Fall 2020 | UC San Diego Teaching & Learning Commons|
 |**MATH 20D**<br>Introduction to Differential Equations<br>*Prof. Ko Woon Um* | Supplemental Instruction Leader<br>Summer 2020 | UC San Diego Teaching & Learning Commons |
